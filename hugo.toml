@@ -5,7 +5,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Senior Software Engineer at Uber working on identity and distributed systems, with published research on device security."
+  description = "Senior Software Engineer at Uber working on identity and distributed systems. Builds and ships AI agents, with published research on device security."
   author = "Davino Mauro Junior"
   shortName = "Davino Junior"
   email = "davinomaurojr@gmail.com"
@@ -18,13 +18,14 @@ disableKinds = ["taxonomy", "term"]
 
   # Rotating hero line
   roles = [
+    "Agentic Engineering",
     "Distributed Systems",
     "Identity & Zero Trust",
     "Backend at Scale",
     "Device Security Research",
   ]
 
-  tagline = "I build large-scale distributed systems. At Uber that means Device Identity E2E: backend services, the Android and iOS SDKs apps integrate with, and the Web surface for device provisioning, login and management. Before that, I built financial platforms at Nubank handling millions of transactions daily."
+  tagline = "I build large-scale distributed systems. At Uber I work on Device Identity end to end: backend services, the Android and iOS SDKs, and the web surface for device login and management. I also build AI tooling that teams across Uber use to operate and secure the systems they own. Before Uber, I built financial platforms at Nubank handling millions of transactions daily."
 
 [[params.social]]
   name = "GitHub"
