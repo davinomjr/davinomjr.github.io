@@ -3,7 +3,7 @@
   <div class="shell">
     {{ partial "section-head.html" (dict "title" "agentic engineering") }}
 
-    <p class="research-intro reveal" style="margin-bottom:0;text-wrap:balance">{{ $agents.intro }}</p>
+    <p class="research-intro reveal" style="margin-bottom:0;max-width:none;text-wrap:balance">{{ $agents.intro }}</p>
 
     <div class="edu-grid">
       {{ range $i, $p := $agents.practices }}
