@@ -1,0 +1,14 @@
+intro: AI agents write the code today, but I still decide what gets built, how it's verified and what ships.
+practices:
+  - title: Intent first
+    body: >-
+      Agents build what you wrote, not what you meant. I settle the goal, the limits and
+      what "done" looks like before any code exists.
+  - title: Trust follows evidence
+    body: >-
+      The easier a result is to check and undo, the more I let agents do alone. The agent
+      that writes the code never approves it.
+  - title: Limits, not promises
+    body: >-
+      Agents can't merge or touch production on their own. It's the same principle as my
+      <a href="#research">security research</a>: restrict what software can do instead of trusting it.

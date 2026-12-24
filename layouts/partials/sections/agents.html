@@ -1,0 +1,17 @@
+{{ $agents := .Site.Data.agents }}
+<section class="section" id="agents">
+  <div class="shell">
+    {{ partial "section-head.html" (dict "title" "agentic engineering") }}
+
+    <p class="research-intro reveal" style="margin-bottom:0;text-wrap:balance">{{ $agents.intro }}</p>
+
+    <div class="edu-grid">
+      {{ range $i, $p := $agents.practices }}
+        <article class="edu reveal" style="--d:{{ mul $i 60 }}ms">
+          <h3>{{ $p.title }}</h3>
+          <p class="note">{{ $p.body | safeHTML }}</p>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
