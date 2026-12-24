@@ -6,7 +6,7 @@
   url: https://github.com/davinomjr/investments-portfolio-manager
   description: >-
     Portfolio manager for B3 and IBKR assets: CVM earnings ingestion, FII metrics,
-    Monte Carlo simulations and market sentiment analysis.
+    Monte Carlo simulations and market sentiment analysis. Built with my agent workflow.
   tags: [Go, Finance, Simulation]
 
 - name: finance-manager

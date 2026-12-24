@@ -30,7 +30,9 @@
     - Built and maintain the client SDKs, Android first with iOS at parity, that let partner apps provision, attest and authenticate devices without reimplementing the identity protocol themselves.
     - Implemented fine-grained authorization for OAuth endpoints and mentored engineers across geos on security patterns.
     - Built a reusable device observability framework spanning four domains (authentication, device lifecycle, external dependencies and security), enabling faster device rollouts through metrics instrumentation, error categorization and operational dashboards.
-    - Founding on-call member within two months of joining; built test automation infrastructure and designed an AI-driven on-call assistant using MCP.
+    - Founding on-call member within two months of joining; built test automation infrastructure.
+    - Turned an MCP-based on-call assistant prototype into an agent adopted by 6+ teams across Uber.
+    - Designed a security analysis agent skill, based on standards such as OWASP and CWE, that reviews PRs as part of AI code review.
   stack: [Go, Java, Kotlin, Swift, TypeScript, gRPC, OAuth 2.0, Zero Trust, Kubernetes]
 
 - company: Nubank

@@ -63,3 +63,15 @@
     - name: M3 / Grafana
     - name: Prometheus
     - name: Jaeger
+
+- id: ai
+  label: AI & Agents
+  accent: yellow
+  items:
+    - name: LLM agents
+    - name: MCP
+    - name: Agent skills
+    - name: Multi-agent workflows
+    - name: Claude Code
+    - name: OpenCode
+    - name: Open-weight and frontier models
