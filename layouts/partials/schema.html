@@ -13,6 +13,7 @@
   "worksFor" (dict "@type" "Organization" "name" .Site.Params.currentCompany "url" .Site.Params.currentCompanyURL)
   "address" (dict "@type" "PostalAddress" "addressLocality" "São Paulo" "addressCountry" "BR")
   "description" .Site.Params.description
+  "knowsAbout" (slice "Agentic engineering" "Distributed systems" "Identity and access management" "Device security")
   "sameAs" $sameAs
 -}}
-<script type="application/ld+json">{{ $schema | jsonify }}</script>
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
