@@ -51,6 +51,10 @@ disableKinds = ["taxonomy", "term"]
   label = "Experience"
 
 [[params.nav]]
+  id = "agents"
+  label = "Agents"
+
+[[params.nav]]
   id = "skills"
   label = "Skills"
 
